@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers & Talent Assembly | ElitWeb Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Ambient Liquid Background Blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <div id="particles-js"></div>
+
+    <!-- Navigation (Routed back to index.html) -->
+    <header id="navbar">
+        <nav class="nav-container">
+            <a href="index.html" class="logo">ElitWeb<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#mission">Mission</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#team">Team</a></li>
+                <li><a href="index.html#contact" class="btn-glass-sm">Client Portal</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu"><i class="fa-solid fa-bars"></i></div>
+        </nav>
+    </header>
+
+    <!-- 1. Hero Section -->
+    <section class="hero" style="min-height: 85vh;">
+        <div class="hero-content">
+            <div class="badge-glass">Student Launchpad & Academy</div>
+            <h1>Build Your Career Before You <span class="gradient-text">Graduate.</span></h1>
+            <p>At ElitWeb Solutions, we don't just hire students. We train future engineers, developers, designers, analysts, and business leaders by giving them real client projects, live codebases, and actual commercial responsibility.</p>
+            <div class="hero-btns">
+                <!-- REPLACE THE HREF BELOW WITH YOUR ACTUAL GOOGLE FORM LINK -->
+                <a href="https://forms.google.com/your-form-link-here" target="_blank" rel="noopener noreferrer" class="btn-primary">Apply Now <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.8em; margin-left: 6px;"></i></a>
+                <a href="#positions" class="btn-secondary">View Open Positions</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Our Mission -->
+    <section class="section-padding" id="mission-careers">
+        <div class="container text-center max-w-800">
+            <span class="sub-accent">Our Thesis</span>
+            <h2 class="section-title">We Believe Talent Exists Everywhere.</h2>
+            <p class="lead" style="color: var(--text-main); font-weight: 500; margin-top: 1rem;">What most university students lack is not intelligence—it is opportunity.</p>
+            <p style="margin-top: 1rem;">Our mission is to permanently bridge the gap between academic theory and the software industry. We eliminate the classic corporate paradox ("you need experience to get a job, but a job to get experience") by putting emerging talent on the front lines of live digital production.</p>
+        </div>
+    </section>
+
+    <!-- 3. Why Join ElitWeb? (Culture Pillars) -->
+    <section class="section-padding pt-0" id="why-us">
+        <div class="container">
+            <div class="text-center section-header">
+                <h3>Why Join The Assembly?</h3>
+                <p>We built the environment we wished we had during our freshman year.</p>
+            </div>
+            <div class="grid-3 mt-medium">
+                <div class="glass-panel p-large card-hover">
+                    <div class="icon-wrap-sm"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h4>Learn by Building</h4>
+                    <p>Stop drowning in tutorial hell. Ship production code for live client environments where latency, SEO, and real user experience actually matter.</p>
+                </div>
+                <div class="glass-panel p-large card-hover">
+                    <div class="icon-wrap-sm"><i class="fa-solid fa-user-graduate"></i></div>
+                    <h4>Professional Mentorship</h4>
+                    <p>Receive direct code reviews, architecture guidance, and career direction from seasoned senior leads and industry veterans.</p>
+                </div>
+                <div class="glass-panel p-large card-hover">
+                    <div class="icon-wrap-sm"><i class="fa-solid fa-scale-balanced"></i></div>
+                    <h4>Flexible Student Ecosystem</h4>
+                    <p>Engineered explicitly for university undergraduates. We structure production sprints around exam weeks and lecture schedules.</p>
+                </div>
+                <div class="glass-panel p-large card-hover">
+                    <div class="icon-wrap-sm"><i class="fa-solid fa-chart-line"></i></div>
+                    <h4>Performance-Based Growth</h4>
+                    <p>No corporate ladder waiting games. Your internal trajectory depends entirely on your code commits, daily consistency, and problem-solving grit.</p>
+                </div>
+                <div class="glass-panel p-large card-hover full-width-mobile">
+                    <div class="icon-wrap-sm"><i class="fa-solid fa-briefcase"></i></div>
+                    <h4>Real Corporate Rigor</h4>
+                    <p>Master the non-coding skills that define senior engineers: async client communication, Agile sprint planning, technical documentation, and SLA compliance.</p>
+                </div>
+                <div class="glass-panel p-large card-hover full-width-mobile">
+                    <div class="icon-wrap-sm"><i class="fa-solid fa-globe"></i></div>
+                    <h4>Remote-First Freedom</h4>
+                    <p>Work from any campus or coffee shop in Bangladesh. We judge your output by the quality of your pull requests, not hours warmed in an office chair.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Who We Are Looking For & Trajectory Roadmap -->
+    <section class="section-padding" id="who-we-want">
+        <div class="container grid-2">
+            <div class="glass-panel p-large">
+                <span class="sub-accent">The Trajectory Test</span>
+                <h2>We Don't Care About Your Highest CGPA.</h2>
+                <p style="margin: 1.5rem 0; font-size: 1.1rem; color: #e2e8f0;">We are looking for people who obsessively improve every single day. A 3.0 student with daily Git commits will outperform a 4.0 student who only codes for midterms.</p>
+                <div class="qualities-grid">
+                    <div class="q-pill"><i class="fa-solid fa-check"></i> Highly Consistent</div>
+                    <div class="q-pill"><i class="fa-solid fa-check"></i> Relentlessly Curious</div>
+                    <div class="q-pill"><i class="fa-solid fa-check"></i> Radically Honest</div>
+                    <div class="q-pill"><i class="fa-solid fa-check"></i> Self-Motivated</div>
+                    <div class="q-pill"><i class="fa-solid fa-check"></i> Fast Learner</div>
+                    <div class="q-pill"><i class="fa-solid fa-check"></i> True Team Player</div>
+                    <div class="q-pill"><i class="fa-solid fa-check"></i> Extreme Ownership</div>
+                    <div class="q-pill"><i class="fa-solid fa-check"></i> Problem Solver</div>
+                </div>
+            </div>
+
+            <!-- Growth Roadmap Callout -->
+            <div class="glass-panel p-large roadmap-panel">
+                <h3>Your Career Trajectory</h3>
+                <p style="margin-bottom: 2rem;">How we scale your professional equity inside the agency:</p>
+                
+                <div class="roadmap-step">
+                    <div class="road-icon">🎓</div>
+                    <div class="road-text">
+                        <h4>01. Production Intern</h4>
+                        <p>Shadow specialist pods, master enterprise Git workflows, and ship micro-features.</p>
+                    </div>
+                </div>
+                <div class="roadmap-connector"></div>
+                <div class="roadmap-step">
+                    <div class="road-icon">💻</div>
+                    <div class="road-text">
+                        <h4>02. Associate Specialist</h4>
+                        <p>Own independent client tickets, direct client communications, and pod deliverables.</p>
+                    </div>
+                </div>
+                <div class="roadmap-connector"></div>
+                <div class="roadmap-step">
+                    <div class="road-icon">🚀</div>
+                    <div class="road-text">
+                        <h4>03. Pod Lead / Architect</h4>
+                        <p>Govern system architectures, mentor incoming student cohorts, and share project revenue equity.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Current Open Positions (With Live Progress Trackers) -->
+    <section class="section-padding" id="positions">
+        <div class="container">
+            <div class="text-center section-header">
+                <span class="sub-accent">Deployment Roster</span>
+                <h2 class="section-title">Current Live Openings</h2>
+                <p>Filter active deployment pods by your academic or technical discipline.</p>
+                
+                <!-- Filter Buttons -->
+                <div class="job-filters mt-medium">
+                    <button class="filter-btn active" data-filter="all">All Pods</button>
+                    <button class="filter-btn" data-filter="software">Software Engineering</button>
+                    <button class="filter-btn" data-filter="data">Data & AI</button>
+                    <button class="filter-btn" data-filter="security">Cybersecurity</button>
+                    <button class="filter-btn" data-filter="business">Business & Operations</button>
+                </div>
+            </div>
+
+            <div class="jobs-grid mt-medium">
+                <!-- Software Engineering -->
+                <div class="glass-panel job-card" data-category="software">
+                    <div class="jc-top">
+                        <span class="jc-tag">Software Dev</span>
+                        <span class="jc-status">Accepting Dossiers</span>
+                    </div>
+                    <h4>Frontend Developer</h4>
+                    <p>Next.js, React, Tailwind CSS, TypeScript UI implementations.</p>
+                    <div class="progress-container">
+                        <div class="prog-label"><span>Positions Filled</span><span>3 / 5</span></div>
+                        <div class="prog-bar"><div class="prog-fill" style="width: 60%;"></div></div>
+                    </div>
+                    <a href="#apply-portal" class="btn-glass-full">View Role & Apply</a>
+                </div>
+
+                <div class="glass-panel job-card" data-category="software">
+                    <div class="jc-top">
+                        <span class="jc-tag">Software Dev</span>
+                        <span class="jc-status">Accepting Dossiers</span>
+                    </div>
+                    <h4>Backend Developer</h4>
+                    <p>Node.js, Express, PostgreSQL, Firebase, RESTful API architecture.</p>
+                    <div class="progress-container">
+                        <div class="prog-label"><span>Positions Filled</span><span>2 / 4</span></div>
+                        <div class="prog-bar"><div class="prog-fill" style="width: 50%;"></div></div>
+                    </div>
+                    <a href="#apply-portal" class="btn-glass-full">View Role & Apply</a>
+                </div>
+
+                <div class="glass-panel job-card" data-category="software">
+                    <div class="jc-top">
+                        <span class="jc-tag">Software Dev</span>
+                        <span class="jc-status high-demand">High Demand</span>
+                    </div>
+                    <h4>Full Stack Developer</h4>
+                    <p>High-concurrency web systems end-to-end engineering.</p>
+                    <div class="progress-container">
+                        <div class="prog-label"><span>Positions Filled</span><span>1 / 3</span></div>
+                        <div class="prog-bar"><div class="prog-fill" style="width: 33%;"></div></div>
+                    </div>
+                    <a href="#apply-portal" class="btn-primary-full">View Role & Apply</a>
+                </div>
+
+                <div class="glass-panel job-card" data-category="software">
+                    <div class="jc-top"><span class="jc-tag">Software Dev</span><span class="jc-status">Open</span></div>
+                    <h4>Mobile App Developer</h4>
+                    <p>React Native / Flutter cross-platform mobile ecosystem builds.</p>
+                    <div class="progress-container"><div class="prog-label"><span>Positions Filled</span><span>0 / 2</span></div><div class="prog-bar"><div class="prog-fill" style="width: 0%;"></div></div></div>
+                    <a href="#apply-portal" class="btn-glass-full">View Role & Apply</a>
+                </div>
+
+                <div class="glass-panel job-card" data-category="software">
+                    <div class="jc-top"><span class="jc-tag">Design Pod</span><span class="jc-status">Open</span></div>
+                    <h4>UI / UX Designer</h4>
+                    <p>Figma prototyping, user journey mapping, and enterprise design systems.</p>
+                    <div class="progress-container"><div class="prog-label"><span>Positions Filled</span><span>1 / 2</span></div><div class="prog-bar"><div class="prog-fill" style="width: 50%;"></div></div></div>
+                    <a href="#apply-portal" class="btn-glass-full">View Role & Apply</a>
+                </div>
+
+                <div class="glass-panel job-card" data-category="software">
+                    <div class="jc-top"><span class="jc-tag">Quality Pod</span><span class="jc-status">Open</span></div>
+                    <h4>QA Engineer</h4>
+                    <p>Automated integration testing, stress benchmarking, and bug auditing.</p>
+                    <div class="progress-container"><div class="prog-label"><span>Positions Filled</span><span>1 / 2</span></div><div class="prog-bar"><div class="prog-fill" style="width: 50%;"></div></div></div>
+                    <a href="#apply-portal" class="btn-glass-full">View Role & Apply</a>
+                </div>
+
+                <!-- Data & AI -->
+                <div class="glass-panel job-card" data-category="data">
+                    <div class="jc-top"><span class="jc-tag">Data & AI</span><span class="jc-status">Future Expansion</span></div>
+                    <h4>Data Analyst</h4>
+                    <p>Executive KPI dashboards, SQL pipelines, and Power BI visualization.</p>
+                    <div class="progress-container"><div class="prog-label"><span>Positions Filled</span><span>0 / 2</span></div><div class="prog-bar"><div class="prog-fill" style="width: 0%;"></div></div></div>
+                    <a href="#apply-portal" class="btn-glass-full">Express Interest</a>
+                </div>
+
+                <div class="glass-panel job-card" data-category="data">
+                    <div class="jc-top"><span class="jc-tag">Data & AI</span><span class="jc-status">Future Expansion</span></div>
+                    <h4>Machine Learning Engineer</h4>
+                    <p>Predictive modeling, neural network training, and agricultural disease CNNs.</p>
+                    <div class="progress-container"><div class="prog-label"><span>Positions Filled</span><span>0 / 1</span></div><div class="prog-bar"><div class="prog-fill" style="width: 0%;"></div></div></div>
+                    <a href="#apply-portal" class="btn-glass-full">Express Interest</a>
+                </div>
+
+                <div class="glass-panel job-card" data-category="data">
+                    <div class="jc-top"><span class="jc-tag">Data & AI</span><span class="jc-status">Future Expansion</span></div>
+                    <h4>AI Engineer / Scientist</h4>
+                    <p>LLM fine-tuning, custom transformer agents (PyMaster AI), and RAG setups.</p>
+                    <div class="progress-container"><div class="prog-label"><span>Positions Filled</span><span>0 / 2</span></div><div class="prog-bar"><div class="prog-fill" style="width: 0%;"></div></div></div>
+                    <a href="#apply-portal" class="btn-glass-full">Express Interest</a>
+                </div>
+
+                <!-- Security -->
+                <div class="glass-panel job-card" data-category="security">
+                    <div class="jc-top"><span class="jc-tag">Cybersecurity</span><span class="jc-status">Future Expansion</span></div>
+                    <h4>Cybersecurity Analyst</h4>
+                    <p>Zero-Trust web hardening, server vulnerability assessments, and threat mitigation.</p>
+                    <div class="progress-container"><div class="prog-label"><span>Positions Filled</span><span>0 / 2</span></div><div class="prog-bar"><div class="prog-fill" style="width: 0%;"></div></div></div>
+                    <a href="#apply-portal" class="btn-glass-full">Express Interest</a>
+                </div>
+
+                <div class="glass-panel job-card" data-category="security">
+                    <div class="jc-top"><span class="jc-tag">Cybersecurity</span><span class="jc-status">Future Expansion</span></div>
+                    <h4>Penetration Tester / Researcher</h4>
+                    <p>White-hat security auditing, packet analysis, and exploit documentation.</p>
+                    <div class="progress-container"><div class="prog-label"><span>Positions Filled</span><span>0 / 1</span></div><div class="prog-bar"><div class="prog-fill" style="width: 0%;"></div></div></div>
+                    <a href="#apply-portal" class="btn-glass-full">Express Interest</a>
+                </div>
+
+                <!-- Business & Operations -->
+                <div class="glass-panel job-card" data-category="business">
+                    <div class="jc-top"><span class="jc-tag">Business Pod</span><span class="jc-status">Active Sprints</span></div>
+                    <h4>Client Outreach Representative</h4>
+                    <p>Market discovery, SMB web audits, lead qualification, and executive introductions.</p>
+                    <div class="progress-container"><div class="prog-label"><span>Positions Filled</span><span>3 / 6</span></div><div class="prog-bar"><div class="prog-fill" style="width: 50%;"></div></div></div>
+                    <a href="#apply-portal" class="btn-glass-full">View Role & Apply</a>
+                </div>
+
+                <div class="glass-panel job-card" data-category="business">
+                    <div class="jc-top"><span class="jc-tag">Business Pod</span><span class="jc-status">Open</span></div>
+                    <h4>Business Dev / Sales Rep</h4>
+                    <p>Client relationship management, consultation scheduling, and proposal closing.</p>
+                    <div class="progress-container"><div class="prog-label"><span>Positions Filled</span><span>1 / 3</span></div><div class="prog-bar"><div class="prog-fill" style="width: 33%;"></div></div></div>
+                    <a href="#apply-portal" class="btn-glass-full">View Role & Apply</a>
+                </div>
+
+                <div class="glass-panel job-card" data-category="business">
+                    <div class="jc-top"><span class="jc-tag">Marketing Pod</span><span class="jc-status">Open</span></div>
+                    <h4>Digital Marketing Executive</h4>
+                    <p>Organic brand reach scaling, LinkedIn strategy, and campaign analytics.</p>
+                    <div class="progress-container"><div class="prog-label"><span>Positions Filled</span><span>0 / 2</span></div><div class="prog-bar"><div class="prog-fill" style="width: 0%;"></div></div></div>
+                    <a href="#apply-portal" class="btn-glass-full">View Role & Apply</a>
+                </div>
+
+                <div class="glass-panel job-card" data-category="business">
+                    <div class="jc-top"><span class="jc-tag">Operations Pod</span><span class="jc-status">Open</span></div>
+                    <h4>Project Coordinator / HR Talent</h4>
+                    <p>Sprint calendar enforcement, cross-pod syncs, and talent acquisition screening.</p>
+                    <div class="progress-container"><div class="prog-label"><span>Positions Filled</span><span>1 / 2</span></div><div class="prog-bar"><div class="prog-fill" style="width: 50%;"></div></div></div>
+                    <a href="#apply-portal" class="btn-glass-full">View Role & Apply</a>
+                </div>
+
+                <div class="glass-panel job-card" data-category="business">
+                    <div class="jc-top"><span class="jc-tag">Creative Pod</span><span class="jc-status">Open</span></div>
+                    <h4>Content Writer / Graphic Designer</h4>
+                    <p>Technical whitepapers, case studies, social branding, and visual media assets.</p>
+                    <div class="progress-container"><div class="prog-label"><span>Positions Filled</span><span>0 / 2</span></div><div class="prog-bar"><div class="prog-fill" style="width: 0%;"></div></div></div>
+                    <a href="#apply-portal" class="btn-glass-full">View Role & Apply</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Internship Program Showcase -->
+    <section class="section-padding pt-0">
+        <div class="container">
+            <div class="glass-panel enterprise-banner" style="border-color: rgba(6,182,212,0.4);">
+                <div class="eb-content">
+                    <span class="badge-glass">Undergraduate Runway</span>
+                    <h3>The Industry Internship Program</h3>
+                    <p>Designed strictly for undergrads who want verified commercial portfolio assets before graduation.</p>
+                    <div class="intern-bullets mt-medium">
+                        <span><i class="fa-solid fa-circle-check"></i> Work on live commercial client builds</span>
+                        <span><i class="fa-solid fa-circle-check"></i> Attend weekly architecture workshops</span>
+                        <span><i class="fa-solid fa-circle-check"></i> Participate in executive sprint syncs</span>
+                        <span><i class="fa-solid fa-circle-check"></i> Cross-collaborate with specialized pods</span>
+                        <span><i class="fa-solid fa-circle-check"></i> Graduate with verified production references</span>
+                    </div>
+                </div>
+                <div class="eb-action">
+                    <div class="eb-price" style="font-size: 1.25rem;">Rolling Intake</div>
+                    <a href="#apply-portal" class="btn-primary">Apply For Internship</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. The 6-Step Hiring Timeline Gauntlet -->
+    <section class="section-padding" id="hiring-process">
+        <div class="container">
+            <div class="text-center section-header">
+                <span class="sub-accent">Intake Protocol</span>
+                <h2 class="section-title">Our 6-Step Intake Gauntlet</h2>
+                <p>Transparent, asynchronous, and engineered to evaluate pure capability.</p>
+            </div>
+
+            <div class="timeline-grid mt-extra">
+                <div class="timeline-card">
+                    <div class="t-num">1️⃣</div>
+                    <h4>Submit Application</h4>
+                    <p>Complete our Google Dossier form. Show us actual code repos or Figma files.</p>
+                </div>
+                <div class="timeline-card">
+                    <div class="t-num">2️⃣</div>
+                    <h4>Async Review</h4>
+                    <p>Engineering leads evaluate your personal projects and problem-solving trajectory.</p>
+                </div>
+                <div class="timeline-card">
+                    <div class="t-num">3️⃣</div>
+                    <h4>Pod Alignment Call</h4>
+                    <p>A 15-minute informal chat with founders to verify async communication discipline.</p>
+                </div>
+                <div class="timeline-card">
+                    <div class="t-num">4️⃣</div>
+                    <h4>Practical Micro-Assessment</h4>
+                    <p>A 48-hour asynchronous code or discovery micro-task reflecting real client scenarios.</p>
+                </div>
+                <div class="timeline-card">
+                    <div class="t-num">5️⃣</div>
+                    <h4>Lead Pod Discussion</h4>
+                    <p>Specialist team peers review your assessment submission and vote on alignment.</p>
+                </div>
+                <div class="timeline-card">
+                    <div class="t-num">6️⃣</div>
+                    <h4>Welcome to ElitWeb</h4>
+                    <p>Provisioned into Slack/GitHub, assigned a senior mentor, and handed ticket #001.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. What You'll Learn & Operational Expectations -->
+    <section class="section-padding pt-0">
+        <div class="container grid-2">
+            
+            <!-- What You Learn -->
+            <div class="glass-panel p-large">
+                <h3>Curriculum & Mastery</h3>
+                <p style="margin-bottom: 1.5rem;">Tangible enterprise competencies gained inside our pods:</p>
+                <div class="learn-grid">
+                    <span><i class="fa-solid fa-comments"></i> Client Comm</span>
+                    <span><i class="fa-solid fa-list-check"></i> Project Mgmt</span>
+                    <span><i class="fa-brands fa-git-alt"></i> Git & GitHub</span>
+                    <span><i class="fa-solid fa-file-lines"></i> Documentation</span>
+                    <span><i class="fa-solid fa-bolt"></i> Next-Gen Tech</span>
+                    <span><i class="fa-solid fa-person-chalkboard"></i> Presentation</span>
+                    <span><i class="fa-solid fa-rotate"></i> Agile Workflow</span>
+                    <span><i class="fa-solid fa-people-group"></i> Collaboration</span>
+                    <span><i class="fa-solid fa-puzzle-piece"></i> Problem Solving</span>
+                    <span><i class="fa-solid fa-stopwatch"></i> Time Mgmt</span>
+                </div>
+            </div>
+
+            <!-- Expectations & Compensation -->
+            <div class="glass-panel p-large" style="display: flex; flex-direction: column; justify-content: space-between;">
+                <div>
+                    <h3>Operational Standards</h3>
+                    <ul class="tier-features mt-medium">
+                        <li><i class="fa-solid fa-clock"></i> Dedicate ~6 hours per day (or custom sprint agreement)</li>
+                        <li><i class="fa-solid fa-message"></i> Maintain proactive, professional async communication</li>
+                        <li><i class="fa-solid fa-calendar-check"></i> Hit production deadlines & attend weekly syncs</li>
+                        <li><i class="fa-solid fa-handshake-angle"></i> Respect pod peers & embrace continuous feedback</li>
+                    </ul>
+                </div>
+
+                <div class="compensation-box mt-medium">
+                    <span class="sub-accent" style="color: #fbbf24;">Transparent Compensation Model</span>
+                    <h4 style="margin: 0.25rem 0 0.5rem 0; color: #fff;">Performance-Based Revenue Sharing</h4>
+                    <p style="font-size: 0.85rem; line-height: 1.5;">We currently operate on a contribution-based revenue equity model. There is no fixed corporate salary during our early startup phase. As client acquisition scales, high-performing engineers earn direct project revenue cuts, executive pod leadership titles, and priority equity packages.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 9. Bonus Features: Project of the Month & Workshop Calendar -->
+    <section class="section-padding pt-0">
+        <div class="container grid-2">
+            
+            <!-- Project of the Month -->
+            <div class="glass-panel p-large" style="background: linear-gradient(135deg, rgba(6,182,212,0.08) 0%, rgba(3,7,18,0.3) 100%);">
+                <div class="glow-tag" style="position: static; transform: none; display: inline-block; margin-bottom: 1rem;">🏆 Project of the Month</div>
+                <h3>Explainable CNN-Transformer</h3>
+                <p style="color: var(--accent-cyan); font-weight: 600; font-size: 0.9rem; margin-bottom: 1rem;">Lead Research & Backend Pod Showcase</p>
+                <p>An autonomous hybrid architecture engineered for classifying and localizing agricultural wheat diseases. Trained across 4,500 iterations, this project highlights how our student leads deploy academic deep learning into real-world diagnostic tools.</p>
+            </div>
+
+            <!-- Workshop Calendar & Spotlight -->
+            <div class="glass-panel p-large">
+                <h3>🗓️ Upcoming Internal Workshops</h3>
+                <div class="workshop-list mt-medium">
+                    <div class="w-event">
+                        <div class="w-date">SAT</div>
+                        <div><strong>Zero-Trust Web Hardening</strong><p>Lead: S. Kabir (Cybersecurity Pod)</p></div>
+                    </div>
+                    <div class="w-event">
+                        <div class="w-date">TUE</div>
+                        <div><strong>Next.js App Router & Edge Latency</strong><p>Lead: Razaul Ibna Bari (Principal Architect)</p></div>
+                    </div>
+                </div>
+
+                <!-- Testimonial Placeholder -->
+                <div class="testimonial-reserve mt-medium">
+                    <p><em>"Working inside ElitWeb pods gave me my first real client architectural runway before I even finished my undergrad."</em></p>
+                    <span>— Incoming Associate Engineer Testimonial Reserve</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 10. Meet Our Leadership & Assembly -->
+    <section class="section-padding" id="team-careers">
+        <div class="container">
+            <div class="text-center section-header">
+                <span class="sub-accent">Pod Command</span>
+                <h2 class="section-title">Meet Your Mentors</h2>
+                <p>The senior strategists and student engineers guiding your work.</p>
+            </div>
+
+            <div class="grid-2 mt-extra max-w-800">
+                <div class="glass-panel team-card">
+                    <div class="avatar"><i class="fa-solid fa-user-tie"></i></div>
+                    <h3>Razaul Ibna Bari</h3>
+                    <span class="role">Founder & CEO</span>
+                    <a href="https://www.linkedin.com/in/razaul-bari-939243402 " target="_blank" class="linkedin-pill"><i class="fa-brands fa-linkedin"></i> LinkedIn Profile</a>
+                </div>
+                <div class="glass-panel team-card">
+                    <div class="avatar"><i class="fa-solid fa-list-check"></i></div>
+                    <h3>Samiur Rabbi Alex</h3>
+                    <span class="role">Project Coordinator</span>
+                    <a href="https://www.linkedin.com/in/samiurrabbialex" target="_blank" class="linkedin-pill"><i class="fa-brands fa-linkedin"></i> LinkedIn Profile</a>
+                </div>
+            </div>
+
+            <div class="glass-panel p-large mt-medium text-center">
+                <h4>Backed by our specialized pod assembly:</h4>
+                <p style="margin-top: 0.5rem; color: #cbd5e1;">Frontend Engineers (Tasin, Tafsin, Omi) • Backend Engineers (Saif, Swaban) • Client Discovery Pod (Afrin, Meghla, Puja)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. Interactive FAQ Section -->
+    <section class="section-padding pt-0" id="faq">
+        <div class="container max-w-800">
+            <div class="text-center section-header">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p>Straight answers to common student inquiries.</p>
+            </div>
+
+            <div class="faq-accordion mt-medium">
+                <div class="glass-panel faq-item">
+                    <button class="faq-question">Do I need previous agency experience to apply? <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>No. We built this agency explicitly for students seeking their first live industry runway. We evaluate your personal GitHub repos, classroom projects, and self-taught experiments.</p></div>
+                </div>
+
+                <div class="glass-panel faq-item">
+                    <button class="faq-question">Do you hire complete coding beginners? <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>We require baseline syntax understanding in your chosen discipline (e.g. basic HTML/CSS/JS or Figma wireframing). We do not teach programming from scratch; we teach how to take existing baseline knowledge and deploy it into production engineering.</p></div>
+                </div>
+
+                <div class="glass-panel faq-item">
+                    <button class="faq-question">Can undergraduates from any semester apply? <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>Yes. Whether you are a 1st-semester freshman or a final-year senior, intake is based entirely on your asynchronous discipline and technical curiosity.</p></div>
+                </div>
+
+                <div class="glass-panel faq-item">
+                    <button class="faq-question">Is there a fixed monthly salary? <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>No. We operate on a transparent contribution-based revenue equity model. Team members earn direct financial cuts from closed client projects they engineer, alongside verified industry experience and executive titles.</p></div>
+                </div>
+
+                <div class="glass-panel faq-item">
+                    <button class="faq-question">How long is the internship program? <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>Standard undergraduate runway agreements run for 3 to 6 months based on sprint milestones and your academic calendar.</p></div>
+                </div>
+
+                <div class="glass-panel faq-item">
+                    <button class="faq-question">Is remote work available? <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>Yes. We operate 100% remote-first across Bangladesh using async Slack, Git, and weekly Notion/Zoom syncs.</p></div>
+                </div>
+
+                <div class="glass-panel faq-item">
+                    <button class="faq-question">Can I switch specialist pods later? <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>Absolutely. If you enter as a Client Discovery intern and self-study Next.js on weekends, you can request an internal technical assessment to migrate into the Frontend pod.</p></div>
+                </div>
+
+                <div class="glass-panel faq-item">
+                    <button class="faq-question">How is internal performance evaluated? <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>Performance is measured by three metrics: code/deliverable quality, milestone reliability, and proactive asynchronous communication.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. Final Call To Action & Application Portal -->
+    <section class="section-padding" id="apply-portal">
+        <div class="container text-center max-w-800">
+            <div class="glass-panel p-large" style="border-color: var(--accent-cyan);">
+                <span class="badge-glass">Deploy Your Talent</span>
+                <h2 style="font-size: 2.75rem; margin: 1rem 0;">Ready to Build Something That Matters?</h2>
+                <p style="font-size: 1.1rem; margin-bottom: 2.5rem;">Join an assembly where learning never stops, student ideas govern architecture, and your code creates real commercial impact.</p>
+                
+                <!-- REQUIRED: GOOGLE FORM BUTTON OPENING IN NEW TAB -->
+                <!-- REPLACE THE HREF BELOW WITH YOUR ACTUAL GOOGLE FORM URL -->
+                <a href="https://forms.gle/FkugpnenNBJt1aCN6" target="_blank" rel="noopener noreferrer" class="btn-primary" style="padding: 1.25rem 3rem; font-size: 1.1rem; font-weight: 800;">
+                    Open Official Dossier Form <i class="fa-solid fa-arrow-up-right-from-square" style="margin-left: 10px;"></i>
+                </a>
+
+                <!-- REQUIRED: FOLLOWUP EMAIL NOTICE IF LATE -->
+                <div class="late-notice mt-medium">
+                    <i class="fa-solid fa-circle-info" style="color: var(--accent-cyan);"></i>
+                    <p><strong>Response Protocol Note:</strong> Our engineering leads personally review every dossier. If you do not receive an asynchronous ping from our assembly within <strong>5 business days</strong>, transmit a direct follow-up inquiry to <a href="mailto:elitwebsolutionsltd@gmail.com">elitwebsolutionsltd@gmail.com</a>.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-bottom" style="border: none; padding-top: 0;">
+            <p>&copy; 2026 ElitWeb Solutions Ltd. Empowering emerging engineers.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
